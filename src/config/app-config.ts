@@ -7,7 +7,7 @@ export const APP_CONFIG = {
   url: "https://localhost",
   repository: "",
   version: packageJson.version,
-  copyright: `© ${currentYear}, Studio Admin.`,
+  copyright: `© ${currentYear}, HugoRomz.`,
   meta: {
     title: "Sistema de Cursos",
     description: "Sistema de Cursos",

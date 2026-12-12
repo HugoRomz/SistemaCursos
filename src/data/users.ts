@@ -4,7 +4,7 @@ export const users = [
     name: "Hugo Rosales",
     username: "HugoRomz",
     email: "hello@hugoromz.com",
-    avatar: "https://avatars.githubusercontent.com/u/43849669",
+    avatar: "",
     role: "administrator",
   },
   {
